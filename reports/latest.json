@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-11-27T22:13:40.079365+00:00",
+  "timestamp_utc": "2026-11-28T22:15:33.801221+00:00",
   "page_count": 67,
   "base_url": "",
   "errors": [],
@@ -84,11 +84,6 @@
       "issues": []
     },
     {
-      "file": "books-genre-1001.html",
-      "title": "コミックス×OL 人気ランキングTOP30｜むらむら速報",
-      "issues": []
-    },
-    {
       "file": "books-genre-1018.html",
       "title": "コミックス×女子校生 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -134,6 +129,11 @@
       "issues": []
     },
     {
+      "file": "books-genre-5004.html",
+      "title": "コミックス×手コキ 人気ランキングTOP30｜むらむら速報",
+      "issues": []
+    },
+    {
       "file": "books-genre-5019.html",
       "title": "コミックス×パイズリ 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -166,11 +166,6 @@
     {
       "file": "doujin-genre-1039.html",
       "title": "同人×人妻・主婦 人気ランキングTOP30｜むらむら速報",
-      "issues": []
-    },
-    {
-      "file": "doujin-genre-152004.html",
-      "title": "同人×ラブラブ・あまあま 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
@@ -219,6 +214,11 @@
       "issues": []
     },
     {
+      "file": "doujin-genre-5022.html",
+      "title": "同人×3P・4P 人気ランキングTOP30｜むらむら速報",
+      "issues": []
+    },
+    {
       "file": "doujin-genre-7110.html",
       "title": "同人×シミュレーション 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -244,11 +244,6 @@
       "issues": []
     },
     {
-      "file": "game-genre-301090.html",
-      "title": "ゲーム×シナリオがいい 人気ランキングTOP30｜むらむら速報",
-      "issues": []
-    },
-    {
       "file": "game-genre-301119.html",
       "title": "ゲーム×世界観がいい 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -266,6 +261,11 @@
     {
       "file": "game-genre-7213.html",
       "title": "ゲーム×恋愛 人気ランキングTOP30｜むらむら速報",
+      "issues": []
+    },
+    {
+      "file": "game-genre-7218.html",
+      "title": "ゲーム×ラブコメ 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
