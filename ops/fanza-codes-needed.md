@@ -3,8 +3,8 @@
 作成日：2026年11月26日（旧「コード不足リスト」）
 **状態：全32枠 設置完了（2026-11-26）** — DMMアフィリエイト（アフィリエイトID: murasoku-001）の公式ウィジェットバナーコードを、各枠のプレースホルダと差し替えて設置済み。サイト監査（ops/site_audit.py）要修正0でpushし、公開ページで配信を確認済み。詳細は ops/広告台帳.csv を参照。
 
-> ⚠️ **要対応：FANZA同人バナー（banner_id=2166_300_250）は表示終了 2026-11-30 15:59**
-> guide-doujin.html の3枠（guide-doujin-top／-sidebar／-bottom）に設置した同人EXPOバナーは **2026-11-30 15:59 で表示が止まる**。それまでに代替バナーコードを取得して差し替えること。台帳CSVの該当3行の備考にも「バナー表示終了 2026-11-30 15:59・要差し替え」と明記済み。
+> ✅ **対応済み（2026-11-29）：FANZA同人バナー（banner_id=2166_300_250）は表示終了 2026-11-30 15:59 のため、2212_300_250（FANZA冬の同人祭 ゲーム300円キャンペーン第1弾）へ差し替え済み**
+> guide-doujin.html の3枠（guide-doujin-top／-sidebar／-bottom）を差し替え、公開ページで配信を確認済み。**次回差し替え期限：2026-12-07 11:59**（2212の表示終了）。台帳CSVの該当3行も更新済み。
 
 ## 設置内容（2026-11-26）
 
@@ -16,7 +16,7 @@
 | FANZAブックス | guide-ebook.html | 2124_300_250 |
 | FANZA動画 | guide-video.html | 67_300_250 |
 | FANZAゲーム | guide-game.html | 258_300_250 |
-| FANZA同人 | guide-doujin.html | 2166_300_250（⚠️ 2026-11-30 15:59 表示終了・要差し替え） |
+| FANZA同人 | guide-doujin.html | 2212_300_250（FANZA冬の同人祭 ゲーム300円キャンペーン第1弾、⚠️ 2026-12-07 11:59 表示終了・要差し替え） |
 
 ### FANZA総合（20枠）
 - beginner.html／price.html／campaign.html／payment.html／faq.html：各 top／sidebar／bottom（15枠）
@@ -29,5 +29,5 @@
 - DLsite：dlsite-top／dlsite-sidebar／dlsite-bottom（公式バナー・テキスト、aid=murasoku）／index-dlsite（公式テキストリンク）— 全て設置済み
 
 ## 残タスク
-1. **2026-11-30 15:59 までに** FANZA同人の代替バナーコードを取得し、guide-doujin.html の3枠を差し替える。
+1. **2026-12-07 11:59 までに** FANZA同人の代替バナーコードを取得し、guide-doujin.html の3枠を差し替える（現行2212の表示終了）。
 2. DLsiteバナーコードを取得したら index-dlsite のテキストリンクをバナーへ差し替え（台帳備考参照）。
