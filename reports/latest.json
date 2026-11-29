@@ -1,9 +1,10 @@
 {
-  "timestamp_utc": "2026-11-29T03:08:30.369789+00:00",
+  "timestamp_utc": "2026-11-29T22:21:15.260346+00:00",
   "page_count": 67,
-  "base_url": "https://muramura-sokuho.pages.dev/",
+  "base_url": "",
   "errors": [],
   "warnings": [
+    "公開URLは未設定です。GitHubの変数 SITE_URL に pages.dev URLを設定可能です（任意）。",
     "DMMアフィリエイト側の審査、成果報酬、利用料金、最新規約は自動検証していません。"
   ],
   "pages": [
@@ -93,11 +94,6 @@
       "issues": []
     },
     {
-      "file": "books-genre-1027.html",
-      "title": "コミックス×美少女 人気ランキングTOP30｜むらむら速報",
-      "issues": []
-    },
-    {
       "file": "books-genre-2001.html",
       "title": "コミックス×巨乳 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -138,6 +134,11 @@
       "issues": []
     },
     {
+      "file": "books-genre-555.html",
+      "title": "コミックス×恋愛 人気ランキングTOP30｜むらむら速報",
+      "issues": []
+    },
+    {
       "file": "books-genre-583.html",
       "title": "コミックス×ラブ＆H 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -165,6 +166,11 @@
     {
       "file": "doujin-genre-1039.html",
       "title": "同人×人妻・主婦 人気ランキングTOP30｜むらむら速報",
+      "issues": []
+    },
+    {
+      "file": "doujin-genre-152004.html",
+      "title": "同人×ラブラブ・あまあま 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
@@ -213,11 +219,6 @@
       "issues": []
     },
     {
-      "file": "doujin-genre-5022.html",
-      "title": "同人×3P・4P 人気ランキングTOP30｜むらむら速報",
-      "issues": []
-    },
-    {
       "file": "doujin-genre-7110.html",
       "title": "同人×シミュレーション 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -243,6 +244,11 @@
       "issues": []
     },
     {
+      "file": "game-genre-301115.html",
+      "title": "ゲーム×初心者おすすめ 人気ランキングTOP30｜むらむら速報",
+      "issues": []
+    },
+    {
       "file": "game-genre-301119.html",
       "title": "ゲーム×世界観がいい 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -265,11 +271,6 @@
     {
       "file": "game-genre-7218.html",
       "title": "ゲーム×ラブコメ 人気ランキングTOP30｜むらむら速報",
-      "issues": []
-    },
-    {
-      "file": "game-genre-7252.html",
-      "title": "ゲーム×ハーレム 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
