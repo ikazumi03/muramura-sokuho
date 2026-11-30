@@ -11,7 +11,8 @@ from urllib.parse import urlsplit
 import argparse, json, re, sys
 
 ROOT=Path(__file__).resolve().parents[1]
-PAGES=sorted(ROOT.glob('*.html'))
+# Google Search Console の所有権確認ファイル（google<hex>.html）はページではないので監査対象から外す
+PAGES=sorted(p for p in ROOT.glob('*.html') if not re.fullmatch(r'google[0-9a-f]+\.html', p.name))
 
 class PageReader(HTMLParser):
     def __init__(self):
