@@ -1,9 +1,10 @@
 {
-  "timestamp_utc": "2026-12-06T13:26:47.885855+00:00",
+  "timestamp_utc": "2026-12-06T22:15:00.238499+00:00",
   "page_count": 55,
-  "base_url": "https://muramura-sokuho.pages.dev/",
+  "base_url": "",
   "errors": [],
   "warnings": [
+    "公開URLは未設定です。GitHubの変数 SITE_URL に pages.dev URLを設定可能です（任意）。",
     "DMMアフィリエイト側の審査、成果報酬、利用料金、最新規約は自動検証していません。"
   ],
   "pages": [
@@ -68,13 +69,13 @@
       "issues": []
     },
     {
-      "file": "books-genre-53.html",
-      "title": "コミックス×単話 人気ランキングTOP30｜むらむら速報",
+      "file": "books-genre-5019.html",
+      "title": "コミックス×パイズリ 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
-      "file": "books-genre-553.html",
-      "title": "コミックス×学園もの 人気ランキングTOP30｜むらむら速報",
+      "file": "books-genre-53.html",
+      "title": "コミックス×単話 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
@@ -208,13 +209,13 @@
       "issues": []
     },
     {
-      "file": "game-genre-7270.html",
-      "title": "ゲーム×バトル 人気ランキングTOP30｜むらむら速報",
+      "file": "game-genre-7252.html",
+      "title": "ゲーム×ハーレム 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
-      "file": "game-genre-7301.html",
-      "title": "ゲーム×制服 人気ランキングTOP30｜むらむら速報",
+      "file": "game-genre-7270.html",
+      "title": "ゲーム×バトル 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {

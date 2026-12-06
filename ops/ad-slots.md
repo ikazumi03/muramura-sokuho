@@ -24,6 +24,8 @@
 | payment-top / -sidebar / -bottom | payment.html | 冒頭／目次下／記事末 | FANZA総合 | 300x250 | 2026-11-20追加 |
 | faq-top / -sidebar / -bottom | faq.html | 冒頭／目次下／記事末 | FANZA総合 | 300x250 | 2026-11-20追加 |
 | dlsite-top / -sidebar / -bottom | dlsite.html | 冒頭／目次下／記事末 | DLsite | 300x250 | DLsite専用枠。FANZA枠とは混在させない。2026-11-20追加 |
+| doujin-dlsite / books-dlsite / game-dlsite | doujin.html / books.html / game.html | 記事末（フッター直前） | DLsite | テキスト | DLsiteクリック0対策で2026-12-07追加。朝のランキング再生成でも保持すること |
+| guide-doujin-dlsite / guide-ebook-dlsite / guide-game-dlsite | guide-doujin.html / guide-ebook.html / guide-game.html | 記事末（フッター直前） | DLsite | テキスト | 2026-12-07追加 |
 
 ## 承認後にやること（ステップ5）
 1. 中村：DMMアフィリエイトの口座登録（本人作業。もちは口座・本人情報に触れない）

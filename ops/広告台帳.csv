@@ -221,3 +221,9 @@ game-genre-7502-mid2,game-genre-7502.html,middle,FANZA動画,300x250,rectangle,�
 game-genre-7502-sticky,game-genre-7502.html,sticky,FANZA動画,320x50,mobile-banner,設置済み,2026-11-27,DMM公式ウィジェットバナー（banner_id 1150_320_50／実写GIF動画）,確認済み,アフィリエイトID murasoku-001。アニメーションGIF。モバイル固定バー（768px以下表示・閉じるボタン付き）
 doujin-sticky,doujin.html,sticky,FANZA動画,320x50,mobile-banner,設置済み,2026-11-27,DMM公式ウィジェットバナー（banner_id 1150_320_50／実写GIF動画）,確認済み,アフィリエイトID murasoku-001。アニメーションGIF。モバイル固定バー（768px以下表示・閉じるボタン付き）
 game-sticky,game.html,sticky,FANZA動画,320x50,mobile-banner,設置済み,2026-11-27,DMM公式ウィジェットバナー（banner_id 1150_320_50／実写GIF動画）,確認済み,アフィリエイトID murasoku-001。アニメーションGIF。モバイル固定バー（768px以下表示・閉じるボタン付き）
+doujin-dlsite,doujin.html,bottom,DLsite,テキスト,link,設置済み,2026-12-07,DLsite公式テキストリンク（aid=murasoku／maniaxトップ＋CG・イラスト）,確認済み,DLsiteクリック0対策でカテゴリページへ拡大
+books-dlsite,books.html,bottom,DLsite,テキスト,link,設置済み,2026-12-07,DLsite公式テキストリンク（aid=murasoku／同人マンガ）,確認済み,DLsiteクリック0対策でカテゴリページへ拡大
+game-dlsite,game.html,bottom,DLsite,テキスト,link,設置済み,2026-12-07,DLsite公式テキストリンク（aid=murasoku／maniaxトップ）,確認済み,DLsiteクリック0対策でカテゴリページへ拡大
+guide-doujin-dlsite,guide-doujin.html,bottom,DLsite,テキスト,link,設置済み,2026-12-07,DLsite公式テキストリンク（aid=murasoku／maniaxトップ＋CG・イラスト）,確認済み,DLsiteクリック0対策でガイドページへ拡大
+guide-ebook-dlsite,guide-ebook.html,bottom,DLsite,テキスト,link,設置済み,2026-12-07,DLsite公式テキストリンク（aid=murasoku／同人マンガ）,確認済み,DLsiteクリック0対策でガイドページへ拡大
+guide-game-dlsite,guide-game.html,bottom,DLsite,テキスト,link,設置済み,2026-12-07,DLsite公式テキストリンク（aid=murasoku／maniaxトップ）,確認済み,DLsiteクリック0対策でガイドページへ拡大
