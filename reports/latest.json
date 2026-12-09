@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-08T22:14:33.835432+00:00",
+  "timestamp_utc": "2026-12-09T22:14:53.446607+00:00",
   "page_count": 55,
   "base_url": "",
   "errors": [],
@@ -21,6 +21,11 @@
     {
       "file": "beginner.html",
       "title": "FANZAを初めて使う方へ｜登録の流れと注意点｜むらむら速報",
+      "issues": []
+    },
+    {
+      "file": "books-genre-1018.html",
+      "title": "コミックス×女子校生 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
@@ -49,11 +54,6 @@
       "issues": []
     },
     {
-      "file": "books-genre-4106.html",
-      "title": "コミックス×騎乗位 人気ランキングTOP30｜むらむら速報",
-      "issues": []
-    },
-    {
       "file": "books-genre-5001.html",
       "title": "コミックス×中出し 人気ランキングTOP30｜むらむら速報",
       "issues": []
@@ -64,13 +64,13 @@
       "issues": []
     },
     {
-      "file": "books-genre-5019.html",
-      "title": "コミックス×パイズリ 人気ランキングTOP30｜むらむら速報",
+      "file": "books-genre-53.html",
+      "title": "コミックス×単話 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
-      "file": "books-genre-53.html",
-      "title": "コミックス×単話 人気ランキングTOP30｜むらむら速報",
+      "file": "books-genre-555.html",
+      "title": "コミックス×恋愛 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
@@ -219,13 +219,13 @@
       "issues": []
     },
     {
-      "file": "game-genre-7466.html",
-      "title": "ゲーム×萌えゲーアワード/美少女ゲームアワード受賞作品 人気ランキングTOP30｜むらむら速報",
+      "file": "game-genre-7252.html",
+      "title": "ゲーム×ハーレム 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
-      "file": "game-genre-7501.html",
-      "title": "ゲーム×ファンタジー 人気ランキングTOP30｜むらむら速報",
+      "file": "game-genre-7466.html",
+      "title": "ゲーム×萌えゲーアワード/美少女ゲームアワード受賞作品 人気ランキングTOP30｜むらむら速報",
       "issues": []
     },
     {
